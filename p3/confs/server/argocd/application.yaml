@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: 'https://github.com/kyoulee/Inception-of-Things.git'
+    repoURL: 'https://github.com/kyoulee/kyoulee-iot.git'
     targetRevision: main
     path: 'p3/confs/cluster'
     directory:
